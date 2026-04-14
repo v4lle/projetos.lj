@@ -1,0 +1,3 @@
+# projetos.lj
+
+PRIMEIRA ETAPA : COMEÇO DO PROJETO
